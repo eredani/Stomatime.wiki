@@ -2,8 +2,8 @@
 
 * # Cuprins
 1. Home - Descriere/Prezentare/Cuprins
-2. Tech - Technologi folosite
-3. Utilitati - Utilitatile oferite
+2. [Tech - Technologiile folosite](https://github.com/eredani/Stomatime/wiki/Tech)
+3. [Utilitati - Utilitatile oferite](https://github.com/eredani/Stomatime/wiki/Utilitati)
 
 * # Descriere
 Stomatime este o platforma web ce face legatura intre cabinetele moderne din Romania si pacientii acestora.
